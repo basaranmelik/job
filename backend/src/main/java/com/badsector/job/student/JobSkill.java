@@ -1,0 +1,17 @@
+package com.badsector.job.student;
+
+public enum JobSkill {
+    GARSON,
+    BARISTA,
+    MUTFAK_YARDIMCISI,
+    MUAVIN,
+    KURYE,
+    KASA_ELEMANI,
+    DEPO_ELEMANI,
+    SAHA_ELEMANI,
+    PROMOSYON_ELEMANI,
+    ANKET_GOREVLISI,
+    ETKINLIK_GOREVLISI,
+    TEMIZLIK_ELEMANI,
+    GUVENLIK
+}
